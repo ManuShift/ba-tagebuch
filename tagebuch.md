@@ -125,9 +125,7 @@
       └── docs/                ← Dokumentation
     - Möglichkeit Bots in /usr/share/awstats/lib/robots.pm manuell einzupflegen (?)
     - Auf Basis dessen könnten sich ExtraSections in der config für eigene Statistiken erstellen
-  - *GoAccess*
-    - 
-  - *Matomo*
+    - *Matomo*
     - Clientseitig grundsätzlich schwierig, da KI-Bots kein Javascript tracking ausführen
     - Matomo bietet Plugins, wleches menschliche vs. ai-agents zugriffe vergleicht
       - **AI Chatbot: nutzergesteuert, Referrer-basiert**
@@ -183,6 +181,7 @@
   - erkennt User Agents
     -![alt text](webalizer_ua_stats.png)
   - Innerhalb von Webalizer keine Klassifikation von AI-Bots möglich
+  - Statistiken: https://support.artfiles.de/Statistiken_(Webalizer)
 
 ---
 
